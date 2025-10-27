@@ -1,0 +1,28 @@
+{
+  "challenges": [
+    {
+      "id": 1,
+      "title": "OSINT 100",
+      "description": "Find our instructor's last name from Secure Web Development class.",
+      "image": "assets/aldaco.png",
+      "answer": "aldaco",
+      "hidden": false
+    },
+    {
+      "id": 2,
+      "title": "Web 100",
+      "description": "Thats weird the image for this challenge didn't load, guess you'll have to guess the flag!",
+      "image": "assets/Flag.png",
+      "answer": "the flag",
+      "hidden": true
+    },
+    {
+      "id": 3,
+      "title": "Misc 100",
+      "description": "It seems we accidentally left the flag in another page... hidden....",
+      "image": "assets/hidden.png",
+      "answer": "Waystation Alpha",
+      "hidden": false
+    }
+  ]
+}
