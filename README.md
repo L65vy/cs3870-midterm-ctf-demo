@@ -1,0 +1,1 @@
+A Demo for my Secure Web Developoment Midterm Project. A blueprint of how the cite is going to visually and logically perform aswell a an oppuritunity to practice some web dev. Challenges are non-techinical a child could solve them lol.
